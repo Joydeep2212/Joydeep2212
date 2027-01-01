@@ -42,7 +42,7 @@ Goal: Become an AI/ML Engineer
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,git,github,vscode,linux,mysql&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=c,cpp,python,git,github,vscode&theme=dark&perline=6" />
 
 </div>
 
