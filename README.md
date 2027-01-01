@@ -25,7 +25,7 @@ Interests:
   - Machine Learning
   - Data Structures & Algorithms
   - Competitive Programming
-  - Software Development
+  
 
 Currently Learning:
   - Python
