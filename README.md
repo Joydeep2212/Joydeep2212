@@ -78,7 +78,6 @@ Goal: Become an AI/ML Engineer
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
@@ -226,13 +225,6 @@ Goal: Become an AI/ML Engineer
 
 ---
 
-## 🏗️ Featured Projects
-
-| Project | Description | Tech Stack |
-|---|---|---|
-| Coming Soon 🚀 | AI/ML Project | Python, ML |
-| Coming Soon 🚀 | DSA Practice Repository | C++, Python |
-| Coming Soon 🚀 | Robotics Project | C++, Arduino |
 
 ---
 
